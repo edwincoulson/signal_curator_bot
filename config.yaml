@@ -1,0 +1,57 @@
+{
+  "initial_capital": 100000,
+  "output_dir": "./signal_curator_bot/output",
+  "cooldown_seconds": 0.01,
+  "enable_live_market_reads": false,
+  "position_sizing": {
+    "high_conf": [0.10, 0.20],
+    "low_conf": [0.02, 0.05]
+  },
+  "risk": {
+    "max_open_positions": 12,
+    "max_daily_loss": 4000,
+    "max_exposure_per_market": 0.05
+  },
+  "adapters": {
+    "gamma_base_url": "https://gamma-api.polymarket.com",
+    "clob_base_url": "https://clob.polymarket.com",
+    "wallet_events_path": "./signal_curator_bot/sample_wallet_events.json"
+  },
+  "correlation_map": {
+    "election_us_2028": ["party_president_2028"],
+    "party_president_2028": ["election_us_2028"],
+    "btc_100k_2026": ["eth_5k_2026"],
+    "eth_5k_2026": ["btc_100k_2026"]
+  },
+  "wallet_risk_baseline": {
+    "wallet_alpha": 1.00,
+    "wallet_beta": 1.20,
+    "wallet_gamma": 0.90,
+    "wallet_delta": 1.10,
+    "wallet_epsilon": 0.80
+  },
+  "wallet_recent_risk": {
+    "wallet_alpha": 1.10,
+    "wallet_beta": 1.85,
+    "wallet_gamma": 0.95,
+    "wallet_delta": 1.00,
+    "wallet_epsilon": 0.82
+  },
+  "policies": {
+    "liquidity": {
+      "min_depth": 4000,
+      "max_spread_bps": 60
+    },
+    "latency": {
+      "max_signal_age_s": 40,
+      "max_price_move_bps": 40
+    },
+    "concentration": {
+      "max_exposure_per_market_pct": 0.05
+    },
+    "wallet_drift": {
+      "drift_reject": 0.8,
+      "drift_reduce": 0.3
+    }
+  }
+}

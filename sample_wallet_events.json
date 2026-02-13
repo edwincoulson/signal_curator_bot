@@ -1,0 +1,70 @@
+[
+  {
+    "event_type": "WalletTradeOpened",
+    "wallet": "wallet_alpha",
+    "market_id": "election_us_2028",
+    "side": "buy",
+    "price": 0.58,
+    "size": 2200,
+    "event_ts": "2026-02-13T20:00:00+00:00",
+    "received_ts": "2026-02-13T20:00:05+00:00",
+    "correlated_group": "us_politics",
+    "metadata": {"depth": 16000, "spread_bps": 18, "current_price": 0.582}
+  },
+  {
+    "event_type": "WalletTradeOpened",
+    "wallet": "wallet_beta",
+    "market_id": "party_president_2028",
+    "side": "buy",
+    "price": 0.61,
+    "size": 2100,
+    "event_ts": "2026-02-13T20:01:00+00:00",
+    "received_ts": "2026-02-13T20:01:47+00:00",
+    "correlated_group": "us_politics",
+    "metadata": {"depth": 9000, "spread_bps": 22, "current_price": 0.632}
+  },
+  {
+    "event_type": "WalletTradeOpened",
+    "wallet": "wallet_gamma",
+    "market_id": "btc_100k_2026",
+    "side": "buy",
+    "price": 0.47,
+    "size": 2800,
+    "event_ts": "2026-02-13T20:02:00+00:00",
+    "received_ts": "2026-02-13T20:02:06+00:00",
+    "metadata": {"depth": 3000, "spread_bps": 45, "current_price": 0.471, "is_two_leg": true}
+  },
+  {
+    "event_type": "WalletTradeOpened",
+    "wallet": "wallet_delta",
+    "market_id": "eth_5k_2026",
+    "side": "buy",
+    "price": 0.52,
+    "size": 2500,
+    "event_ts": "2026-02-13T20:03:00+00:00",
+    "received_ts": "2026-02-13T20:03:03+00:00",
+    "metadata": {"depth": 12500, "spread_bps": 14, "current_price": 0.519}
+  },
+  {
+    "event_type": "WalletTradeClosed",
+    "wallet": "wallet_alpha",
+    "market_id": "election_us_2028",
+    "side": "sell",
+    "price": 0.60,
+    "size": 900,
+    "event_ts": "2026-02-13T20:04:00+00:00",
+    "received_ts": "2026-02-13T20:04:04+00:00",
+    "metadata": {}
+  },
+  {
+    "event_type": "WalletTradeOpened",
+    "wallet": "wallet_epsilon",
+    "market_id": "fed_cuts_2026",
+    "side": "buy",
+    "price": 0.43,
+    "size": 1950,
+    "event_ts": "2026-02-13T20:05:00+00:00",
+    "received_ts": "2026-02-13T20:05:02+00:00",
+    "metadata": {"depth": 14200, "spread_bps": 19, "current_price": 0.429}
+  }
+]
